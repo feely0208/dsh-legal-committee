@@ -1,0 +1,4 @@
+# @deepwhale-cn/dsh-legal-committee 的组合层
+- insert:
+    - id: legal-committee
+      name: '@deepwhale-cn/dsh-legal-committee'
