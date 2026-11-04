@@ -1,7 +1,7 @@
 {
   "name": "@deepwhale-cn/dsh-legal-committee",
-  "version": "0.1.0",
-  "description": "深鲸专委工作台：23 个全国律协专业委员会 × 5 类任务，确定性生成任务清单、分工建议、季度排期与交付物清单，导出 Markdown + CSV",
+  "version": "0.1.1",
+  "description": "深鲸法律专委工作台：23 个全国律协专业委员会 × 5 类任务，确定性生成任务清单、分工建议、季度排期与交付物清单，导出 Markdown + CSV",
   "type": "module",
   "license": "MIT",
   "keywords": [
